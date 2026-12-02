@@ -1,0 +1,58 @@
+{
+  "data_source": "synthetic",
+  "rows": 2200,
+  "best_model": "SVM (RBF)",
+  "results": {
+    "Logistic Regression": {
+      "cv_accuracy": 0.9625,
+      "test_accuracy": 0.9545,
+      "precision": 0.9556,
+      "recall": 0.9545,
+      "f1": 0.9542
+    },
+    "Decision Tree": {
+      "cv_accuracy": 0.908,
+      "test_accuracy": 0.9227,
+      "precision": 0.9244,
+      "recall": 0.9227,
+      "f1": 0.922
+    },
+    "KNN": {
+      "cv_accuracy": 0.9528,
+      "test_accuracy": 0.95,
+      "precision": 0.9538,
+      "recall": 0.95,
+      "f1": 0.9499
+    },
+    "SVM (RBF)": {
+      "cv_accuracy": 0.9659,
+      "test_accuracy": 0.9568,
+      "precision": 0.9576,
+      "recall": 0.9568,
+      "f1": 0.9568
+    },
+    "Random Forest": {
+      "cv_accuracy": 0.9631,
+      "test_accuracy": 0.9545,
+      "precision": 0.9553,
+      "recall": 0.9545,
+      "f1": 0.9544
+    },
+    "Gradient Boosting": {
+      "cv_accuracy": 0.9341,
+      "test_accuracy": 0.9318,
+      "precision": 0.9355,
+      "recall": 0.9318,
+      "f1": 0.9317
+    }
+  },
+  "feature_importance": {
+    "N": 0.14730622823107764,
+    "P": 0.16117092017059745,
+    "K": 0.1473045983574221,
+    "temperature": 0.09106948850347633,
+    "humidity": 0.18572542890644475,
+    "ph": 0.06869355173246211,
+    "rainfall": 0.1987297840985197
+  }
+}
